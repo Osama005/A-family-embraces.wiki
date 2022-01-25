@@ -1,5 +1,0 @@
-![35404397](https://user-images.githubusercontent.com/64384240/150879705-ece55ede-dcdc-40dd-9943-4b921ed35448.jpg)
-![CHILDR~1](https://user-images.githubusercontent.com/64384240/150879720-8ded5b1f-e934-4772-bd77-58fd495919c5.JPG)
-![embrace](https://user-images.githubusercontent.com/64384240/150879735-60ac49a9-ad79-4629-a531-7a1807d6cf2a.png)
-![embrace1](https://user-images.githubusercontent.com/64384240/150879745-4a934575-672a-4a4b-82fc-63d66c5e669a.png)
-![man](https://user-images.githubusercontent.com/64384240/150879755-41a8a08b-d2ee-4e21-ac8a-fde57c150b88.png)
